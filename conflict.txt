@@ -1,1 +1,1 @@
-Git is easy to understand
+Git supports collaboration and version control
